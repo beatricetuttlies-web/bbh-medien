@@ -1,0 +1,826 @@
+{
+ "woche": "2026-KW50",
+ "probe": "MANUAL",
+ "slots": [
+  {
+   "id": "2026-12-08-h01",
+   "zeit": "2026-12-08T07:30:00+01:00",
+   "hook": "Unter uns: Gehst du abends im Bett den *Tag* durch?",
+   "typ": "unteruns",
+   "nr": 1,
+   "clip": "clips/hc-2026-11-17-07.mp4",
+   "clip_id": "hc-2026-11-17-07",
+   "pos": "oben",
+   "aha": "Grübeln kann Herzschlag und Cortisol hochhalten. Schreib vor dem Schlafen auf, was morgen ansteht.",
+   "caption": "Du liegst im Bett, das Licht ist aus, und dein Kopf geht den Tag noch einmal durch: die Mail, das Gespräch, die Liste für morgen.\n\nFür dein Stresssystem kann schon eine Sorge reichen, um so zu reagieren, als wäre die Gefahr echt. Eine große Auswertung von 60 Studien zeigt, dass beim Grübeln und Sorgen Herzschlag, Blutdruck und Cortisol erhöht bleiben können. So bleibt dein Körper im Alarm, obwohl du längst liegst.\n\nWas helfen kann: Schreib vor dem Schlafengehen fünf Minuten lang auf, was morgen und in den nächsten Tagen ansteht. In einer Schlaflabor-Studie schliefen Menschen, die abends eine To-do-Liste schrieben, schneller ein als die, die über Erledigtes schrieben. Je genauer die Liste war, desto schneller ging es.\n\nSchick das der Freundin, die abends nicht abschalten kann.\n\n#gedankenkarussell #einschlafen #nervensystem",
+   "thema": "Gedankenkarussell am Abend: warum der Kopf im Alarm bleibt",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-08-h02",
+   "zeit": "2026-12-08T09:00:00+01:00",
+   "hook": "Dein Körper reagiert auf eine Sorge wie auf echte *Gefahr*.",
+   "typ": "koerper",
+   "nr": 2,
+   "clip": "clips/hc-2026-11-17-07.mp4",
+   "clip_id": "hc-2026-11-17-07",
+   "pos": "oben",
+   "aha": "Deshalb kann dein Herz abends noch klopfen, obwohl du längst im Bett liegst.",
+   "caption": "Du liegst im Bett, das Licht ist aus, und dein Kopf geht den Tag noch einmal durch: die Mail, das Gespräch, die Liste für morgen.\n\nFür dein Stresssystem kann schon eine Sorge reichen, um so zu reagieren, als wäre die Gefahr echt. Eine große Auswertung von 60 Studien zeigt, dass beim Grübeln und Sorgen Herzschlag, Blutdruck und Cortisol erhöht bleiben können. So bleibt dein Körper im Alarm, obwohl du längst liegst.\n\nWas helfen kann: Schreib vor dem Schlafengehen fünf Minuten lang auf, was morgen und in den nächsten Tagen ansteht. In einer Schlaflabor-Studie schliefen Menschen, die abends eine To-do-Liste schrieben, schneller ein als die, die über Erledigtes schrieben. Je genauer die Liste war, desto schneller ging es.\n\nSchick das der Freundin, die abends nicht abschalten kann.\n\n#gedankenkarussell #einschlafen #nervensystem",
+   "thema": "Gedankenkarussell am Abend: warum der Kopf im Alarm bleibt",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     4,
+     "Schick das der Freundin, die abends nicht abschalten kann."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-08-h03",
+   "zeit": "2026-12-08T10:30:00+01:00",
+   "hook": "Ich wünschte, du wüsstest, was Grübeln mit deinem *Herzschlag* macht.",
+   "typ": "wuenschte",
+   "nr": 3,
+   "clip": "clips/hc-2026-11-17-11.mp4",
+   "clip_id": "hc-2026-11-17-11",
+   "pos": "oben",
+   "aha": "Beim Grübeln können Herzschlag, Blutdruck und Cortisol erhöht bleiben, auch wenn du ruhig im Bett liegst.",
+   "caption": "Du liegst im Bett, das Licht ist aus, und dein Kopf geht den Tag noch einmal durch: die Mail, das Gespräch, die Liste für morgen.\n\nFür dein Stresssystem kann schon eine Sorge reichen, um so zu reagieren, als wäre die Gefahr echt. Eine große Auswertung von 60 Studien zeigt, dass beim Grübeln und Sorgen Herzschlag, Blutdruck und Cortisol erhöht bleiben können. So bleibt dein Körper im Alarm, obwohl du längst liegst.\n\nWas helfen kann: Schreib vor dem Schlafengehen fünf Minuten lang auf, was morgen und in den nächsten Tagen ansteht. In einer Schlaflabor-Studie schliefen Menschen, die abends eine To-do-Liste schrieben, schneller ein als die, die über Erledigtes schrieben. Je genauer die Liste war, desto schneller ging es.\n\nSchick das der Freundin, die abends nicht abschalten kann.\n\n#gedankenkarussell #einschlafen #nervensystem",
+   "thema": "Gedankenkarussell am Abend: warum der Kopf im Alarm bleibt",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-08-h04",
+   "zeit": "2026-12-08T12:00:00+01:00",
+   "hook": "Darum bist du abends müde und trotzdem *hellwach*.",
+   "typ": "grund",
+   "nr": 4,
+   "clip": "clips/hc-2026-11-17-11.mp4",
+   "clip_id": "hc-2026-11-17-11",
+   "pos": "oben",
+   "aha": "Grübeln hält dein Stresssystem im Alarm. Fünf Minuten To-do-Liste vor dem Schlafen können helfen.",
+   "caption": "Du liegst im Bett, das Licht ist aus, und dein Kopf geht den Tag noch einmal durch: die Mail, das Gespräch, die Liste für morgen.\n\nFür dein Stresssystem kann schon eine Sorge reichen, um so zu reagieren, als wäre die Gefahr echt. Eine große Auswertung von 60 Studien zeigt, dass beim Grübeln und Sorgen Herzschlag, Blutdruck und Cortisol erhöht bleiben können. So bleibt dein Körper im Alarm, obwohl du längst liegst.\n\nWas helfen kann: Schreib vor dem Schlafengehen fünf Minuten lang auf, was morgen und in den nächsten Tagen ansteht. In einer Schlaflabor-Studie schliefen Menschen, die abends eine To-do-Liste schrieben, schneller ein als die, die über Erledigtes schrieben. Je genauer die Liste war, desto schneller ging es.\n\nSchick das der Freundin, die abends nicht abschalten kann.\n\n#gedankenkarussell #einschlafen #nervensystem",
+   "thema": "Gedankenkarussell am Abend: warum der Kopf im Alarm bleibt",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     4,
+     "Schick das der Freundin, die abends nicht abschalten kann."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-08-h05",
+   "zeit": "2026-12-08T13:30:00+01:00",
+   "hook": "Licht aus. Und jedes Mal startet das *Gedankenkarussell*.",
+   "typ": "jedesmal",
+   "nr": 5,
+   "clip": "clips/hc-2026-11-17-13.mp4",
+   "clip_id": "hc-2026-11-17-13",
+   "pos": "oben",
+   "aha": "Dein Stresssystem reagiert auf Sorgen wie auf echte Gefahr. Aufschreiben kann deinen Kopf entlasten.",
+   "caption": "Du liegst im Bett, das Licht ist aus, und dein Kopf geht den Tag noch einmal durch: die Mail, das Gespräch, die Liste für morgen.\n\nFür dein Stresssystem kann schon eine Sorge reichen, um so zu reagieren, als wäre die Gefahr echt. Eine große Auswertung von 60 Studien zeigt, dass beim Grübeln und Sorgen Herzschlag, Blutdruck und Cortisol erhöht bleiben können. So bleibt dein Körper im Alarm, obwohl du längst liegst.\n\nWas helfen kann: Schreib vor dem Schlafengehen fünf Minuten lang auf, was morgen und in den nächsten Tagen ansteht. In einer Schlaflabor-Studie schliefen Menschen, die abends eine To-do-Liste schrieben, schneller ein als die, die über Erledigtes schrieben. Je genauer die Liste war, desto schneller ging es.\n\nSchick das der Freundin, die abends nicht abschalten kann.\n\n#gedankenkarussell #einschlafen #nervensystem",
+   "thema": "Gedankenkarussell am Abend: warum der Kopf im Alarm bleibt",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-08-h06",
+   "zeit": "2026-12-08T15:00:00+01:00",
+   "hook": "Das ist für dich, wenn dein Kopf abends nicht *abschaltet*.",
+   "typ": "fuerdich",
+   "nr": 6,
+   "clip": "clips/hc-2026-11-17-13.mp4",
+   "clip_id": "hc-2026-11-17-13",
+   "pos": "oben",
+   "aha": "Schreib vor dem Schlafen fünf Minuten auf, was morgen ansteht. Das kann dir beim Einschlafen helfen.",
+   "caption": "Du liegst im Bett, das Licht ist aus, und dein Kopf geht den Tag noch einmal durch: die Mail, das Gespräch, die Liste für morgen.\n\nFür dein Stresssystem kann schon eine Sorge reichen, um so zu reagieren, als wäre die Gefahr echt. Eine große Auswertung von 60 Studien zeigt, dass beim Grübeln und Sorgen Herzschlag, Blutdruck und Cortisol erhöht bleiben können. So bleibt dein Körper im Alarm, obwohl du längst liegst.\n\nWas helfen kann: Schreib vor dem Schlafengehen fünf Minuten lang auf, was morgen und in den nächsten Tagen ansteht. In einer Schlaflabor-Studie schliefen Menschen, die abends eine To-do-Liste schrieben, schneller ein als die, die über Erledigtes schrieben. Je genauer die Liste war, desto schneller ging es.\n\nSchick das der Freundin, die abends nicht abschalten kann.\n\n#gedankenkarussell #einschlafen #nervensystem",
+   "thema": "Gedankenkarussell am Abend: warum der Kopf im Alarm bleibt",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     4,
+     "Schick das der Freundin, die abends nicht abschalten kann."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-08-h07",
+   "zeit": "2026-12-08T16:30:00+01:00",
+   "hook": "Du liegst im Bett und schreibst die Mail *im Kopf*.",
+   "typ": "szene",
+   "nr": 7,
+   "clip": "clips/hc-2026-11-18-04.mp4",
+   "clip_id": "hc-2026-11-18-04",
+   "pos": "oben",
+   "aha": "Für deinen Körper ist das Arbeit. Grübeln kann Herzschlag und Cortisol abends hochhalten.",
+   "caption": "Du liegst im Bett, das Licht ist aus, und dein Kopf geht den Tag noch einmal durch: die Mail, das Gespräch, die Liste für morgen.\n\nFür dein Stresssystem kann schon eine Sorge reichen, um so zu reagieren, als wäre die Gefahr echt. Eine große Auswertung von 60 Studien zeigt, dass beim Grübeln und Sorgen Herzschlag, Blutdruck und Cortisol erhöht bleiben können. So bleibt dein Körper im Alarm, obwohl du längst liegst.\n\nWas helfen kann: Schreib vor dem Schlafengehen fünf Minuten lang auf, was morgen und in den nächsten Tagen ansteht. In einer Schlaflabor-Studie schliefen Menschen, die abends eine To-do-Liste schrieben, schneller ein als die, die über Erledigtes schrieben. Je genauer die Liste war, desto schneller ging es.\n\nSchick das der Freundin, die abends nicht abschalten kann.\n\n#gedankenkarussell #einschlafen #nervensystem",
+   "thema": "Gedankenkarussell am Abend: warum der Kopf im Alarm bleibt",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-08-h08",
+   "zeit": "2026-12-08T18:00:00+01:00",
+   "hook": "Du darfst die Liste für morgen *aufschreiben*.",
+   "typ": "erlaubnis",
+   "nr": 8,
+   "clip": "clips/hc-2026-11-18-04.mp4",
+   "clip_id": "hc-2026-11-18-04",
+   "pos": "oben",
+   "aha": "In einer Studie schliefen Menschen mit abendlicher To-do-Liste schneller ein. Dein Kopf muss sie dann nicht festhalten.",
+   "caption": "Du liegst im Bett, das Licht ist aus, und dein Kopf geht den Tag noch einmal durch: die Mail, das Gespräch, die Liste für morgen.\n\nFür dein Stresssystem kann schon eine Sorge reichen, um so zu reagieren, als wäre die Gefahr echt. Eine große Auswertung von 60 Studien zeigt, dass beim Grübeln und Sorgen Herzschlag, Blutdruck und Cortisol erhöht bleiben können. So bleibt dein Körper im Alarm, obwohl du längst liegst.\n\nWas helfen kann: Schreib vor dem Schlafengehen fünf Minuten lang auf, was morgen und in den nächsten Tagen ansteht. In einer Schlaflabor-Studie schliefen Menschen, die abends eine To-do-Liste schrieben, schneller ein als die, die über Erledigtes schrieben. Je genauer die Liste war, desto schneller ging es.\n\nSchick das der Freundin, die abends nicht abschalten kann.\n\n#gedankenkarussell #einschlafen #nervensystem",
+   "thema": "Gedankenkarussell am Abend: warum der Kopf im Alarm bleibt",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     4,
+     "Schick das der Freundin, die abends nicht abschalten kann."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-08-h09",
+   "zeit": "2026-12-08T19:30:00+01:00",
+   "hook": "Hör auf, abends im Bett den Tag zu *wiederholen*.",
+   "typ": "hoerauf",
+   "nr": 9,
+   "clip": "clips/hc-2026-11-17-07.mp4",
+   "clip_id": "hc-2026-11-17-07",
+   "pos": "oben",
+   "aha": "Grübeln hält deinen Körper im Alarm. Schreib stattdessen fünf Minuten auf, was morgen ansteht.",
+   "caption": "Du liegst im Bett, das Licht ist aus, und dein Kopf geht den Tag noch einmal durch: die Mail, das Gespräch, die Liste für morgen.\n\nFür dein Stresssystem kann schon eine Sorge reichen, um so zu reagieren, als wäre die Gefahr echt. Eine große Auswertung von 60 Studien zeigt, dass beim Grübeln und Sorgen Herzschlag, Blutdruck und Cortisol erhöht bleiben können. So bleibt dein Körper im Alarm, obwohl du längst liegst.\n\nWas helfen kann: Schreib vor dem Schlafengehen fünf Minuten lang auf, was morgen und in den nächsten Tagen ansteht. In einer Schlaflabor-Studie schliefen Menschen, die abends eine To-do-Liste schrieben, schneller ein als die, die über Erledigtes schrieben. Je genauer die Liste war, desto schneller ging es.\n\nSchick das der Freundin, die abends nicht abschalten kann.\n\n#gedankenkarussell #einschlafen #nervensystem",
+   "thema": "Gedankenkarussell am Abend: warum der Kopf im Alarm bleibt",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-08-h10",
+   "zeit": "2026-12-08T21:00:00+01:00",
+   "hook": "Daran erkennst du Grübeln: Dein Herz klopft noch im *Liegen*.",
+   "typ": "erkennen",
+   "nr": 10,
+   "clip": "clips/hc-2026-11-17-11.mp4",
+   "clip_id": "hc-2026-11-17-11",
+   "pos": "oben",
+   "aha": "Sorgen können dein Stresssystem aktiv halten. Ein Zettel neben dem Bett kann deinen Kopf entlasten.",
+   "caption": "Du liegst im Bett, das Licht ist aus, und dein Kopf geht den Tag noch einmal durch: die Mail, das Gespräch, die Liste für morgen.\n\nFür dein Stresssystem kann schon eine Sorge reichen, um so zu reagieren, als wäre die Gefahr echt. Eine große Auswertung von 60 Studien zeigt, dass beim Grübeln und Sorgen Herzschlag, Blutdruck und Cortisol erhöht bleiben können. So bleibt dein Körper im Alarm, obwohl du längst liegst.\n\nWas helfen kann: Schreib vor dem Schlafengehen fünf Minuten lang auf, was morgen und in den nächsten Tagen ansteht. In einer Schlaflabor-Studie schliefen Menschen, die abends eine To-do-Liste schrieben, schneller ein als die, die über Erledigtes schrieben. Je genauer die Liste war, desto schneller ging es.\n\nSchick das der Freundin, die abends nicht abschalten kann.\n\n#gedankenkarussell #einschlafen #nervensystem",
+   "thema": "Gedankenkarussell am Abend: warum der Kopf im Alarm bleibt",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     4,
+     "Schick das der Freundin, die abends nicht abschalten kann."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-09-h01",
+   "zeit": "2026-12-09T07:30:00+01:00",
+   "hook": "Dein Körper zählt dein Training zum Dezember-Stress *dazu*.",
+   "typ": "koerper",
+   "nr": 1,
+   "clip": "clips/hc-2026-12-07-07.mp4",
+   "clip_id": "hc-2026-12-07-07",
+   "pos": "oben",
+   "aha": "Training ist ein Stressreiz. Ist die Woche schon voll, kann dir die Erholung danach fehlen.",
+   "caption": "Weihnachtsfeier, Jahresabschluss, Geschenke, und dazwischen sollen auch noch die harten Trainings in die Woche.\n\nFür deinen Körper ist Training ein Stressreiz. Herzschlag und Stresshormone steigen, und stärker wirst du erst in der Erholung danach. Ist dein Dezember schon voll, kann hartes Training zur nächsten Belastung werden, und die Erholung kommt zu kurz. In der Sportmedizin ist das gut beschrieben: Zu viel Belastung bei zu wenig Erholung kann Leistung, Schlaf und Stimmung über Wochen verschlechtern.\n\nWas in vollen Wochen besser passen kann: 15 bis 25 Minuten zügig gehen oder locker Rad fahren, in einem Tempo, bei dem du dich noch unterhalten kannst. In einer Studie mit Menschen mit stressbedingter Erschöpfung senkten 22 lockere Minuten auf dem Rad Müdigkeit und Stress.\n\nSchick das der Freundin, die auch erschöpft noch hart trainiert.\n\n#sport #dezember #stress",
+   "thema": "Voller Dezember-Kalender, und das harte Training soll auch noch rein",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-09-h02",
+   "zeit": "2026-12-09T09:00:00+01:00",
+   "hook": "Ich wünschte, du wüsstest das vor dem nächsten *Feierabend-Workout*.",
+   "typ": "wuenschte",
+   "nr": 2,
+   "clip": "clips/hc-2026-12-07-07.mp4",
+   "clip_id": "hc-2026-12-07-07",
+   "pos": "oben",
+   "aha": "Bei vollem Kalender kann hartes Training die Erholung verdrängen. 20 lockere Minuten können dir mehr bringen.",
+   "caption": "Weihnachtsfeier, Jahresabschluss, Geschenke, und dazwischen sollen auch noch die harten Trainings in die Woche.\n\nFür deinen Körper ist Training ein Stressreiz. Herzschlag und Stresshormone steigen, und stärker wirst du erst in der Erholung danach. Ist dein Dezember schon voll, kann hartes Training zur nächsten Belastung werden, und die Erholung kommt zu kurz. In der Sportmedizin ist das gut beschrieben: Zu viel Belastung bei zu wenig Erholung kann Leistung, Schlaf und Stimmung über Wochen verschlechtern.\n\nWas in vollen Wochen besser passen kann: 15 bis 25 Minuten zügig gehen oder locker Rad fahren, in einem Tempo, bei dem du dich noch unterhalten kannst. In einer Studie mit Menschen mit stressbedingter Erschöpfung senkten 22 lockere Minuten auf dem Rad Müdigkeit und Stress.\n\nSchick das der Freundin, die auch erschöpft noch hart trainiert.\n\n#sport #dezember #stress",
+   "thema": "Voller Dezember-Kalender, und das harte Training soll auch noch rein",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     4,
+     "Schick das der Freundin, die auch erschöpft noch hart trainiert."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-09-h03",
+   "zeit": "2026-12-09T10:30:00+01:00",
+   "hook": "Darum macht dich Training im Dezember eher *platter*.",
+   "typ": "grund",
+   "nr": 3,
+   "clip": "clips/hc-2026-12-07-05.mp4",
+   "clip_id": "hc-2026-12-07-05",
+   "pos": "oben",
+   "aha": "Stärker wirst du erst in der Erholung. Fehlt die, kann jede harte Einheit zusätzlich Kraft kosten.",
+   "caption": "Weihnachtsfeier, Jahresabschluss, Geschenke, und dazwischen sollen auch noch die harten Trainings in die Woche.\n\nFür deinen Körper ist Training ein Stressreiz. Herzschlag und Stresshormone steigen, und stärker wirst du erst in der Erholung danach. Ist dein Dezember schon voll, kann hartes Training zur nächsten Belastung werden, und die Erholung kommt zu kurz. In der Sportmedizin ist das gut beschrieben: Zu viel Belastung bei zu wenig Erholung kann Leistung, Schlaf und Stimmung über Wochen verschlechtern.\n\nWas in vollen Wochen besser passen kann: 15 bis 25 Minuten zügig gehen oder locker Rad fahren, in einem Tempo, bei dem du dich noch unterhalten kannst. In einer Studie mit Menschen mit stressbedingter Erschöpfung senkten 22 lockere Minuten auf dem Rad Müdigkeit und Stress.\n\nSchick das der Freundin, die auch erschöpft noch hart trainiert.\n\n#sport #dezember #stress",
+   "thema": "Voller Dezember-Kalender, und das harte Training soll auch noch rein",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-09-h04",
+   "zeit": "2026-12-09T12:00:00+01:00",
+   "hook": "Jedes Mal trainierst du hart, obwohl du schon *leer* bist.",
+   "typ": "jedesmal",
+   "nr": 4,
+   "clip": "clips/hc-2026-12-07-05.mp4",
+   "clip_id": "hc-2026-12-07-05",
+   "pos": "oben",
+   "aha": "Für deinen Körper zählt alles als Belastung. Tausch diese Woche eine harte Einheit gegen einen Spaziergang.",
+   "caption": "Weihnachtsfeier, Jahresabschluss, Geschenke, und dazwischen sollen auch noch die harten Trainings in die Woche.\n\nFür deinen Körper ist Training ein Stressreiz. Herzschlag und Stresshormone steigen, und stärker wirst du erst in der Erholung danach. Ist dein Dezember schon voll, kann hartes Training zur nächsten Belastung werden, und die Erholung kommt zu kurz. In der Sportmedizin ist das gut beschrieben: Zu viel Belastung bei zu wenig Erholung kann Leistung, Schlaf und Stimmung über Wochen verschlechtern.\n\nWas in vollen Wochen besser passen kann: 15 bis 25 Minuten zügig gehen oder locker Rad fahren, in einem Tempo, bei dem du dich noch unterhalten kannst. In einer Studie mit Menschen mit stressbedingter Erschöpfung senkten 22 lockere Minuten auf dem Rad Müdigkeit und Stress.\n\nSchick das der Freundin, die auch erschöpft noch hart trainiert.\n\n#sport #dezember #stress",
+   "thema": "Voller Dezember-Kalender, und das harte Training soll auch noch rein",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     4,
+     "Schick das der Freundin, die auch erschöpft noch hart trainiert."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-09-h05",
+   "zeit": "2026-12-09T13:30:00+01:00",
+   "hook": "Das ist für dich, wenn du im Dezember *hart* trainierst.",
+   "typ": "fuerdich",
+   "nr": 5,
+   "clip": "clips/hc-2026-11-17-03.mp4",
+   "clip_id": "hc-2026-11-17-03",
+   "pos": "oben",
+   "aha": "Bei vollem Kalender kann lockere Bewegung besser passen. Das Tempo stimmt, wenn du dich noch unterhalten kannst.",
+   "caption": "Weihnachtsfeier, Jahresabschluss, Geschenke, und dazwischen sollen auch noch die harten Trainings in die Woche.\n\nFür deinen Körper ist Training ein Stressreiz. Herzschlag und Stresshormone steigen, und stärker wirst du erst in der Erholung danach. Ist dein Dezember schon voll, kann hartes Training zur nächsten Belastung werden, und die Erholung kommt zu kurz. In der Sportmedizin ist das gut beschrieben: Zu viel Belastung bei zu wenig Erholung kann Leistung, Schlaf und Stimmung über Wochen verschlechtern.\n\nWas in vollen Wochen besser passen kann: 15 bis 25 Minuten zügig gehen oder locker Rad fahren, in einem Tempo, bei dem du dich noch unterhalten kannst. In einer Studie mit Menschen mit stressbedingter Erschöpfung senkten 22 lockere Minuten auf dem Rad Müdigkeit und Stress.\n\nSchick das der Freundin, die auch erschöpft noch hart trainiert.\n\n#sport #dezember #stress",
+   "thema": "Voller Dezember-Kalender, und das harte Training soll auch noch rein",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-09-h06",
+   "zeit": "2026-12-09T15:00:00+01:00",
+   "hook": "Ein Tag voller Termine, und abends noch *HIIT*.",
+   "typ": "szene",
+   "nr": 6,
+   "clip": "clips/hc-2026-11-17-03.mp4",
+   "clip_id": "hc-2026-11-17-03",
+   "pos": "oben",
+   "aha": "Hartes Training ist ein weiterer Stressreiz. Zügiges Gehen kann dir an solchen Tagen mehr geben.",
+   "caption": "Weihnachtsfeier, Jahresabschluss, Geschenke, und dazwischen sollen auch noch die harten Trainings in die Woche.\n\nFür deinen Körper ist Training ein Stressreiz. Herzschlag und Stresshormone steigen, und stärker wirst du erst in der Erholung danach. Ist dein Dezember schon voll, kann hartes Training zur nächsten Belastung werden, und die Erholung kommt zu kurz. In der Sportmedizin ist das gut beschrieben: Zu viel Belastung bei zu wenig Erholung kann Leistung, Schlaf und Stimmung über Wochen verschlechtern.\n\nWas in vollen Wochen besser passen kann: 15 bis 25 Minuten zügig gehen oder locker Rad fahren, in einem Tempo, bei dem du dich noch unterhalten kannst. In einer Studie mit Menschen mit stressbedingter Erschöpfung senkten 22 lockere Minuten auf dem Rad Müdigkeit und Stress.\n\nSchick das der Freundin, die auch erschöpft noch hart trainiert.\n\n#sport #dezember #stress",
+   "thema": "Voller Dezember-Kalender, und das harte Training soll auch noch rein",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     4,
+     "Schick das der Freundin, die auch erschöpft noch hart trainiert."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-09-h07",
+   "zeit": "2026-12-09T16:30:00+01:00",
+   "hook": "Du darfst im Dezember *langsamer* trainieren.",
+   "typ": "erlaubnis",
+   "nr": 7,
+   "clip": "clips/hc-2026-11-17-10.mp4",
+   "clip_id": "hc-2026-11-17-10",
+   "pos": "oben",
+   "aha": "In einer Studie senkten 22 lockere Minuten auf dem Rad bei Erschöpfung Müdigkeit und Stress.",
+   "caption": "Weihnachtsfeier, Jahresabschluss, Geschenke, und dazwischen sollen auch noch die harten Trainings in die Woche.\n\nFür deinen Körper ist Training ein Stressreiz. Herzschlag und Stresshormone steigen, und stärker wirst du erst in der Erholung danach. Ist dein Dezember schon voll, kann hartes Training zur nächsten Belastung werden, und die Erholung kommt zu kurz. In der Sportmedizin ist das gut beschrieben: Zu viel Belastung bei zu wenig Erholung kann Leistung, Schlaf und Stimmung über Wochen verschlechtern.\n\nWas in vollen Wochen besser passen kann: 15 bis 25 Minuten zügig gehen oder locker Rad fahren, in einem Tempo, bei dem du dich noch unterhalten kannst. In einer Studie mit Menschen mit stressbedingter Erschöpfung senkten 22 lockere Minuten auf dem Rad Müdigkeit und Stress.\n\nSchick das der Freundin, die auch erschöpft noch hart trainiert.\n\n#sport #dezember #stress",
+   "thema": "Voller Dezember-Kalender, und das harte Training soll auch noch rein",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-09-h08",
+   "zeit": "2026-12-09T18:00:00+01:00",
+   "hook": "Hör auf, dich an vollen Tagen abends noch *auszupowern*.",
+   "typ": "hoerauf",
+   "nr": 8,
+   "clip": "clips/hc-2026-11-17-10.mp4",
+   "clip_id": "hc-2026-11-17-10",
+   "pos": "oben",
+   "aha": "Dein Körper wird in der Erholung stärker. Ein ruhiger Spaziergang kann dir jetzt mehr bringen.",
+   "caption": "Weihnachtsfeier, Jahresabschluss, Geschenke, und dazwischen sollen auch noch die harten Trainings in die Woche.\n\nFür deinen Körper ist Training ein Stressreiz. Herzschlag und Stresshormone steigen, und stärker wirst du erst in der Erholung danach. Ist dein Dezember schon voll, kann hartes Training zur nächsten Belastung werden, und die Erholung kommt zu kurz. In der Sportmedizin ist das gut beschrieben: Zu viel Belastung bei zu wenig Erholung kann Leistung, Schlaf und Stimmung über Wochen verschlechtern.\n\nWas in vollen Wochen besser passen kann: 15 bis 25 Minuten zügig gehen oder locker Rad fahren, in einem Tempo, bei dem du dich noch unterhalten kannst. In einer Studie mit Menschen mit stressbedingter Erschöpfung senkten 22 lockere Minuten auf dem Rad Müdigkeit und Stress.\n\nSchick das der Freundin, die auch erschöpft noch hart trainiert.\n\n#sport #dezember #stress",
+   "thema": "Voller Dezember-Kalender, und das harte Training soll auch noch rein",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     4,
+     "Schick das der Freundin, die auch erschöpft noch hart trainiert."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-09-h09",
+   "zeit": "2026-12-09T19:30:00+01:00",
+   "hook": "Daran erkennst du zu viel Training: Du bist danach *platter*.",
+   "typ": "erkennen",
+   "nr": 9,
+   "clip": "clips/hc-2026-12-07-07.mp4",
+   "clip_id": "hc-2026-12-07-07",
+   "pos": "oben",
+   "aha": "Wacher nach dem Sport spricht für Reserven. Platter danach spricht eher dafür, dass es gerade zu viel ist.",
+   "caption": "Weihnachtsfeier, Jahresabschluss, Geschenke, und dazwischen sollen auch noch die harten Trainings in die Woche.\n\nFür deinen Körper ist Training ein Stressreiz. Herzschlag und Stresshormone steigen, und stärker wirst du erst in der Erholung danach. Ist dein Dezember schon voll, kann hartes Training zur nächsten Belastung werden, und die Erholung kommt zu kurz. In der Sportmedizin ist das gut beschrieben: Zu viel Belastung bei zu wenig Erholung kann Leistung, Schlaf und Stimmung über Wochen verschlechtern.\n\nWas in vollen Wochen besser passen kann: 15 bis 25 Minuten zügig gehen oder locker Rad fahren, in einem Tempo, bei dem du dich noch unterhalten kannst. In einer Studie mit Menschen mit stressbedingter Erschöpfung senkten 22 lockere Minuten auf dem Rad Müdigkeit und Stress.\n\nSchick das der Freundin, die auch erschöpft noch hart trainiert.\n\n#sport #dezember #stress",
+   "thema": "Voller Dezember-Kalender, und das harte Training soll auch noch rein",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-09-h10",
+   "zeit": "2026-12-09T21:00:00+01:00",
+   "hook": "Unter uns: Passt dein Training gerade zu deinem *Kalender*?",
+   "typ": "unteruns",
+   "nr": 10,
+   "clip": "clips/hc-2026-12-07-05.mp4",
+   "clip_id": "hc-2026-12-07-05",
+   "pos": "oben",
+   "aha": "Ist der Dezember voll, kann lockere Bewegung besser passen als jede harte Einheit.",
+   "caption": "Weihnachtsfeier, Jahresabschluss, Geschenke, und dazwischen sollen auch noch die harten Trainings in die Woche.\n\nFür deinen Körper ist Training ein Stressreiz. Herzschlag und Stresshormone steigen, und stärker wirst du erst in der Erholung danach. Ist dein Dezember schon voll, kann hartes Training zur nächsten Belastung werden, und die Erholung kommt zu kurz. In der Sportmedizin ist das gut beschrieben: Zu viel Belastung bei zu wenig Erholung kann Leistung, Schlaf und Stimmung über Wochen verschlechtern.\n\nWas in vollen Wochen besser passen kann: 15 bis 25 Minuten zügig gehen oder locker Rad fahren, in einem Tempo, bei dem du dich noch unterhalten kannst. In einer Studie mit Menschen mit stressbedingter Erschöpfung senkten 22 lockere Minuten auf dem Rad Müdigkeit und Stress.\n\nSchick das der Freundin, die auch erschöpft noch hart trainiert.\n\n#sport #dezember #stress",
+   "thema": "Voller Dezember-Kalender, und das harte Training soll auch noch rein",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     4,
+     "Schick das der Freundin, die auch erschöpft noch hart trainiert."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-10-h01",
+   "zeit": "2026-12-10T07:30:00+01:00",
+   "hook": "*5 Zeichen* für Mental Load",
+   "typ": "wuenschte",
+   "nr": 1,
+   "clip": "clips/hc-2026-11-18-01.mp4",
+   "clip_id": "hc-2026-11-18-01",
+   "pos": "oben",
+   "aha": "Du denkst an jeden Geburtstag\nDu weißt, was im Kühlschrank fehlt\nDu planst die Geschenke für alle\nNachts fällt dir noch etwas ein\nDu bist nie richtig fertig",
+   "caption": "Geschenke für alle, die Weihnachtsfeier im Büro, wer bringt was zum Essen mit, und die Karte an die Tante. Du denkst für alle an alles.\n\nDiese unsichtbare Denkarbeit hat einen Namen: Mental Load. Studien zeigen, dass in Paaren vor allem Frauen vorausdenken, planen und im Blick behalten, was noch fehlt. Offene Aufgaben bleiben dabei im Kopf aktiv und können sich immer wieder melden. In Experimenten störten unerledigte Aufgaben weniger, sobald die Teilnehmenden einen konkreten Plan dafür aufgeschrieben hatten, auch bevor die Aufgabe erledigt war.\n\nSo kann es heute aussehen: Schreib alles, was du im Kopf trägst, auf einen Zettel. Dann gib eine Sache davon komplett ab, mit allem Mitdenken.\n\nSchick das der Freundin, die vor Weihnachten für alle mitdenkt.\n\n#mentalload #weihnachten #nervensystem",
+   "thema": "Mental Load vor Weihnachten: Du denkst für alle an alles",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 9.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     6.5,
+     "Offene Aufgaben bleiben im Kopf aktiv. Schreib heute alles auf und gib eine Sache ab."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-10-h02",
+   "zeit": "2026-12-10T09:00:00+01:00",
+   "hook": "Darum bist du müde, obwohl du kaum etwas *getan* hast.",
+   "typ": "grund",
+   "nr": 2,
+   "clip": "clips/hc-2026-11-18-01.mp4",
+   "clip_id": "hc-2026-11-18-01",
+   "pos": "oben",
+   "aha": "Vorausdenken und Planen ist unsichtbare Arbeit. Offene Aufgaben können sich immer wieder in deinem Kopf melden.",
+   "caption": "Geschenke für alle, die Weihnachtsfeier im Büro, wer bringt was zum Essen mit, und die Karte an die Tante. Du denkst für alle an alles.\n\nDiese unsichtbare Denkarbeit hat einen Namen: Mental Load. Studien zeigen, dass in Paaren vor allem Frauen vorausdenken, planen und im Blick behalten, was noch fehlt. Offene Aufgaben bleiben dabei im Kopf aktiv und können sich immer wieder melden. In Experimenten störten unerledigte Aufgaben weniger, sobald die Teilnehmenden einen konkreten Plan dafür aufgeschrieben hatten, auch bevor die Aufgabe erledigt war.\n\nSo kann es heute aussehen: Schreib alles, was du im Kopf trägst, auf einen Zettel. Dann gib eine Sache davon komplett ab, mit allem Mitdenken.\n\nSchick das der Freundin, die vor Weihnachten für alle mitdenkt.\n\n#mentalload #weihnachten #nervensystem",
+   "thema": "Mental Load vor Weihnachten: Du denkst für alle an alles",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-10-h03",
+   "zeit": "2026-12-10T10:30:00+01:00",
+   "hook": "*3 Schritte* gegen Mental Load vor Weihnachten",
+   "typ": "jedesmal",
+   "nr": 3,
+   "clip": "clips/hc-2026-11-18-11.mp4",
+   "clip_id": "hc-2026-11-18-11",
+   "pos": "oben",
+   "aha": "1. Alles aufschreiben, was im Kopf ist\n2. Eine Aufgabe komplett abgeben\n3. Für jede offene Sache einen Termin setzen",
+   "caption": "Geschenke für alle, die Weihnachtsfeier im Büro, wer bringt was zum Essen mit, und die Karte an die Tante. Du denkst für alle an alles.\n\nDiese unsichtbare Denkarbeit hat einen Namen: Mental Load. Studien zeigen, dass in Paaren vor allem Frauen vorausdenken, planen und im Blick behalten, was noch fehlt. Offene Aufgaben bleiben dabei im Kopf aktiv und können sich immer wieder melden. In Experimenten störten unerledigte Aufgaben weniger, sobald die Teilnehmenden einen konkreten Plan dafür aufgeschrieben hatten, auch bevor die Aufgabe erledigt war.\n\nSo kann es heute aussehen: Schreib alles, was du im Kopf trägst, auf einen Zettel. Dann gib eine Sache davon komplett ab, mit allem Mitdenken.\n\nSchick das der Freundin, die vor Weihnachten für alle mitdenkt.\n\n#mentalload #weihnachten #nervensystem",
+   "thema": "Mental Load vor Weihnachten: Du denkst für alle an alles",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 9.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     6.5,
+     "In Experimenten störten offene Aufgaben weniger, sobald ein konkreter Plan auf Papier stand."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-10-h04",
+   "zeit": "2026-12-10T12:00:00+01:00",
+   "hook": "Schick das der Freundin, die für alle *mitdenkt*.",
+   "typ": "teilen",
+   "nr": 4,
+   "clip": "clips/hc-2026-11-18-11.mp4",
+   "clip_id": "hc-2026-11-18-11",
+   "pos": "oben",
+   "aha": "Offene Aufgaben bleiben im Kopf aktiv. Ein Plan auf Papier kann sie leiser machen.",
+   "caption": "Geschenke für alle, die Weihnachtsfeier im Büro, wer bringt was zum Essen mit, und die Karte an die Tante. Du denkst für alle an alles.\n\nDiese unsichtbare Denkarbeit hat einen Namen: Mental Load. Studien zeigen, dass in Paaren vor allem Frauen vorausdenken, planen und im Blick behalten, was noch fehlt. Offene Aufgaben bleiben dabei im Kopf aktiv und können sich immer wieder melden. In Experimenten störten unerledigte Aufgaben weniger, sobald die Teilnehmenden einen konkreten Plan dafür aufgeschrieben hatten, auch bevor die Aufgabe erledigt war.\n\nSo kann es heute aussehen: Schreib alles, was du im Kopf trägst, auf einen Zettel. Dann gib eine Sache davon komplett ab, mit allem Mitdenken.\n\nSchick das der Freundin, die vor Weihnachten für alle mitdenkt.\n\n#mentalload #weihnachten #nervensystem",
+   "thema": "Mental Load vor Weihnachten: Du denkst für alle an alles",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-10-h05",
+   "zeit": "2026-12-10T13:30:00+01:00",
+   "hook": "Was du an Weihnachten *alles* im Kopf trägst",
+   "typ": "szene",
+   "nr": 5,
+   "clip": "clips/hc-2026-11-18-14.mp4",
+   "clip_id": "hc-2026-11-18-14",
+   "pos": "oben",
+   "aha": "Geschenke für alle\nWer was zum Essen mitbringt\nDie Karte an die Tante\nDie Feier im Büro\nUnd wann du dich erholst",
+   "caption": "Geschenke für alle, die Weihnachtsfeier im Büro, wer bringt was zum Essen mit, und die Karte an die Tante. Du denkst für alle an alles.\n\nDiese unsichtbare Denkarbeit hat einen Namen: Mental Load. Studien zeigen, dass in Paaren vor allem Frauen vorausdenken, planen und im Blick behalten, was noch fehlt. Offene Aufgaben bleiben dabei im Kopf aktiv und können sich immer wieder melden. In Experimenten störten unerledigte Aufgaben weniger, sobald die Teilnehmenden einen konkreten Plan dafür aufgeschrieben hatten, auch bevor die Aufgabe erledigt war.\n\nSo kann es heute aussehen: Schreib alles, was du im Kopf trägst, auf einen Zettel. Dann gib eine Sache davon komplett ab, mit allem Mitdenken.\n\nSchick das der Freundin, die vor Weihnachten für alle mitdenkt.\n\n#mentalload #weihnachten #nervensystem",
+   "thema": "Mental Load vor Weihnachten: Du denkst für alle an alles",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 9.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     6.5,
+     "Diese Denkarbeit sieht niemand. Sie kann dich trotzdem erschöpfen."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-10-h06",
+   "zeit": "2026-12-10T15:00:00+01:00",
+   "hook": "Du darfst eine Aufgabe *komplett* abgeben.",
+   "typ": "erlaubnis",
+   "nr": 6,
+   "clip": "clips/hc-2026-11-18-14.mp4",
+   "clip_id": "hc-2026-11-18-14",
+   "pos": "oben",
+   "aha": "Gib sie mit allem Mitdenken ab: Wer sie übernimmt, plant, erinnert und erledigt sie auch.",
+   "caption": "Geschenke für alle, die Weihnachtsfeier im Büro, wer bringt was zum Essen mit, und die Karte an die Tante. Du denkst für alle an alles.\n\nDiese unsichtbare Denkarbeit hat einen Namen: Mental Load. Studien zeigen, dass in Paaren vor allem Frauen vorausdenken, planen und im Blick behalten, was noch fehlt. Offene Aufgaben bleiben dabei im Kopf aktiv und können sich immer wieder melden. In Experimenten störten unerledigte Aufgaben weniger, sobald die Teilnehmenden einen konkreten Plan dafür aufgeschrieben hatten, auch bevor die Aufgabe erledigt war.\n\nSo kann es heute aussehen: Schreib alles, was du im Kopf trägst, auf einen Zettel. Dann gib eine Sache davon komplett ab, mit allem Mitdenken.\n\nSchick das der Freundin, die vor Weihnachten für alle mitdenkt.\n\n#mentalload #weihnachten #nervensystem",
+   "thema": "Mental Load vor Weihnachten: Du denkst für alle an alles",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-10-h07",
+   "zeit": "2026-12-10T16:30:00+01:00",
+   "hook": "So gibst du eine Aufgabe *wirklich* ab",
+   "typ": "hoerauf",
+   "nr": 7,
+   "clip": "clips/hc-2026-12-07-01.mp4",
+   "clip_id": "hc-2026-12-07-01",
+   "pos": "oben",
+   "aha": "1. Ganz abgeben, samt Planen und Erinnern\n2. Sagen, bis wann sie erledigt ist\n3. Nicht nachfragen, nicht kontrollieren\n4. Das Ergebnis so lassen, wie es wird",
+   "caption": "Geschenke für alle, die Weihnachtsfeier im Büro, wer bringt was zum Essen mit, und die Karte an die Tante. Du denkst für alle an alles.\n\nDiese unsichtbare Denkarbeit hat einen Namen: Mental Load. Studien zeigen, dass in Paaren vor allem Frauen vorausdenken, planen und im Blick behalten, was noch fehlt. Offene Aufgaben bleiben dabei im Kopf aktiv und können sich immer wieder melden. In Experimenten störten unerledigte Aufgaben weniger, sobald die Teilnehmenden einen konkreten Plan dafür aufgeschrieben hatten, auch bevor die Aufgabe erledigt war.\n\nSo kann es heute aussehen: Schreib alles, was du im Kopf trägst, auf einen Zettel. Dann gib eine Sache davon komplett ab, mit allem Mitdenken.\n\nSchick das der Freundin, die vor Weihnachten für alle mitdenkt.\n\n#mentalload #weihnachten #nervensystem",
+   "thema": "Mental Load vor Weihnachten: Du denkst für alle an alles",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 9.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     6.5,
+     "So kann auch das Mitdenken wegfallen, und dein Kopf wird ein Stück leiser."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-10-h08",
+   "zeit": "2026-12-10T18:00:00+01:00",
+   "hook": "Daran erkennst du Mental Load: Du bist nie richtig *fertig*.",
+   "typ": "erkennen",
+   "nr": 8,
+   "clip": "clips/hc-2026-12-07-01.mp4",
+   "clip_id": "hc-2026-12-07-01",
+   "pos": "oben",
+   "aha": "Vorausdenken und im Blick behalten kann den ganzen Tag weiterlaufen. Schreib heute alles auf und gib eine Sache ab.",
+   "caption": "Geschenke für alle, die Weihnachtsfeier im Büro, wer bringt was zum Essen mit, und die Karte an die Tante. Du denkst für alle an alles.\n\nDiese unsichtbare Denkarbeit hat einen Namen: Mental Load. Studien zeigen, dass in Paaren vor allem Frauen vorausdenken, planen und im Blick behalten, was noch fehlt. Offene Aufgaben bleiben dabei im Kopf aktiv und können sich immer wieder melden. In Experimenten störten unerledigte Aufgaben weniger, sobald die Teilnehmenden einen konkreten Plan dafür aufgeschrieben hatten, auch bevor die Aufgabe erledigt war.\n\nSo kann es heute aussehen: Schreib alles, was du im Kopf trägst, auf einen Zettel. Dann gib eine Sache davon komplett ab, mit allem Mitdenken.\n\nSchick das der Freundin, die vor Weihnachten für alle mitdenkt.\n\n#mentalload #weihnachten #nervensystem",
+   "thema": "Mental Load vor Weihnachten: Du denkst für alle an alles",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-10-h09",
+   "zeit": "2026-12-10T19:30:00+01:00",
+   "hook": "Warum du müde bist, obwohl du *wenig* getan hast",
+   "typ": "unteruns",
+   "nr": 9,
+   "clip": "clips/hc-2026-11-18-01.mp4",
+   "clip_id": "hc-2026-11-18-01",
+   "pos": "oben",
+   "aha": "Vorausdenken ist Arbeit\nPlanen ist Arbeit\nAn alles erinnern ist Arbeit\nNur sieht sie niemand",
+   "caption": "Geschenke für alle, die Weihnachtsfeier im Büro, wer bringt was zum Essen mit, und die Karte an die Tante. Du denkst für alle an alles.\n\nDiese unsichtbare Denkarbeit hat einen Namen: Mental Load. Studien zeigen, dass in Paaren vor allem Frauen vorausdenken, planen und im Blick behalten, was noch fehlt. Offene Aufgaben bleiben dabei im Kopf aktiv und können sich immer wieder melden. In Experimenten störten unerledigte Aufgaben weniger, sobald die Teilnehmenden einen konkreten Plan dafür aufgeschrieben hatten, auch bevor die Aufgabe erledigt war.\n\nSo kann es heute aussehen: Schreib alles, was du im Kopf trägst, auf einen Zettel. Dann gib eine Sache davon komplett ab, mit allem Mitdenken.\n\nSchick das der Freundin, die vor Weihnachten für alle mitdenkt.\n\n#mentalload #weihnachten #nervensystem",
+   "thema": "Mental Load vor Weihnachten: Du denkst für alle an alles",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 9.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     6.5,
+     "Offene Aufgaben können sich immer wieder melden. Ein Plan auf Papier kann sie leiser machen."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-10-h10",
+   "zeit": "2026-12-10T21:00:00+01:00",
+   "hook": "Dein Kopf hält jede offene Aufgabe *aktiv*.",
+   "typ": "koerper",
+   "nr": 10,
+   "clip": "clips/hc-2026-11-18-11.mp4",
+   "clip_id": "hc-2026-11-18-11",
+   "pos": "oben",
+   "aha": "Deshalb melden sie sich abends und nachts. Ein konkreter Plan auf Papier kann sie leiser machen.",
+   "caption": "Geschenke für alle, die Weihnachtsfeier im Büro, wer bringt was zum Essen mit, und die Karte an die Tante. Du denkst für alle an alles.\n\nDiese unsichtbare Denkarbeit hat einen Namen: Mental Load. Studien zeigen, dass in Paaren vor allem Frauen vorausdenken, planen und im Blick behalten, was noch fehlt. Offene Aufgaben bleiben dabei im Kopf aktiv und können sich immer wieder melden. In Experimenten störten unerledigte Aufgaben weniger, sobald die Teilnehmenden einen konkreten Plan dafür aufgeschrieben hatten, auch bevor die Aufgabe erledigt war.\n\nSo kann es heute aussehen: Schreib alles, was du im Kopf trägst, auf einen Zettel. Dann gib eine Sache davon komplett ab, mit allem Mitdenken.\n\nSchick das der Freundin, die vor Weihnachten für alle mitdenkt.\n\n#mentalload #weihnachten #nervensystem",
+   "thema": "Mental Load vor Weihnachten: Du denkst für alle an alles",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-11-h01",
+   "zeit": "2026-12-11T07:30:00+01:00",
+   "hook": "*5 Zeichen*, dass dein Akku leer ist",
+   "typ": "grund",
+   "nr": 1,
+   "clip": "clips/hc-2026-12-07-03.mp4",
+   "clip_id": "hc-2026-12-07-03",
+   "pos": "oben",
+   "aha": "1. Schlaf füllt dich nicht mehr auf\n2. Kleinigkeiten bringen dich aus der Fassung\n3. Du vergisst Termine\n4. Nach Sport bist du platter\n5. Freie Tage reichen nicht mehr",
+   "caption": "Viele Frauen merken erst spät, dass ihr Akku leer ist. Die Warnzeichen sind oft schon lange da.\n\nTypische Warnzeichen für stressbedingte Erschöpfung: Auch Schlaf und freie Tage füllen dich nicht mehr auf, Kleinigkeiten bringen dich aus der Fassung, du vergisst Dinge, und nach Anstrengung brauchst du lange, um dich zu erholen. Nach Sport bist du eher platter als wacher. Genau diese Zeichen beschreibt die Forschung zu stressbedingter Erschöpfung, vor allem wenn sie über Wochen fast jeden Tag da sind.\n\nWas du jetzt tun kannst: Zähl heute, wie viele dieser Zeichen du gerade kennst. Sind es mehrere, nimm diese Woche bewusst eine Sache raus und plane feste Pausen ein. Bleibt es über Wochen so, hol dir Unterstützung.\n\nSchick das der Freundin, die seit Wochen auf Reserve läuft.\n\n#erschöpfung #nervensystem #stress",
+   "thema": "Warnzeichen: Woran du merkst, dass dein Akku leer ist",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 9.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     6.5,
+     "Kennst du mehrere davon seit Wochen? Dann kann dein Energiekonto im Minus sein."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-11-h02",
+   "zeit": "2026-12-11T09:00:00+01:00",
+   "hook": "Du schläfst acht Stunden und wachst *wie gerädert* auf.",
+   "typ": "jedesmal",
+   "nr": 2,
+   "clip": "clips/hc-2026-12-07-03.mp4",
+   "clip_id": "hc-2026-12-07-03",
+   "pos": "oben",
+   "aha": "Hilft Schlaf seit Wochen nicht mehr, kann das ein Warnzeichen sein. Nimm diese Woche eine Sache raus.",
+   "caption": "Viele Frauen merken erst spät, dass ihr Akku leer ist. Die Warnzeichen sind oft schon lange da.\n\nTypische Warnzeichen für stressbedingte Erschöpfung: Auch Schlaf und freie Tage füllen dich nicht mehr auf, Kleinigkeiten bringen dich aus der Fassung, du vergisst Dinge, und nach Anstrengung brauchst du lange, um dich zu erholen. Nach Sport bist du eher platter als wacher. Genau diese Zeichen beschreibt die Forschung zu stressbedingter Erschöpfung, vor allem wenn sie über Wochen fast jeden Tag da sind.\n\nWas du jetzt tun kannst: Zähl heute, wie viele dieser Zeichen du gerade kennst. Sind es mehrere, nimm diese Woche bewusst eine Sache raus und plane feste Pausen ein. Bleibt es über Wochen so, hol dir Unterstützung.\n\nSchick das der Freundin, die seit Wochen auf Reserve läuft.\n\n#erschöpfung #nervensystem #stress",
+   "thema": "Warnzeichen: Woran du merkst, dass dein Akku leer ist",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-11-h03",
+   "zeit": "2026-12-11T10:30:00+01:00",
+   "hook": "Gestresst oder *ausgelaugt*? So unterscheidest du es",
+   "typ": "fuerdich",
+   "nr": 3,
+   "clip": "clips/hc-2026-11-17-01.mp4",
+   "clip_id": "hc-2026-11-17-01",
+   "pos": "oben",
+   "aha": "Gestresst: Eine gute Nacht hilft\nAusgelaugt: Auch Schlaf füllt nicht auf\nGestresst: Nach Sport bist du wacher\nAusgelaugt: Nach Sport bist du platter",
+   "caption": "Viele Frauen merken erst spät, dass ihr Akku leer ist. Die Warnzeichen sind oft schon lange da.\n\nTypische Warnzeichen für stressbedingte Erschöpfung: Auch Schlaf und freie Tage füllen dich nicht mehr auf, Kleinigkeiten bringen dich aus der Fassung, du vergisst Dinge, und nach Anstrengung brauchst du lange, um dich zu erholen. Nach Sport bist du eher platter als wacher. Genau diese Zeichen beschreibt die Forschung zu stressbedingter Erschöpfung, vor allem wenn sie über Wochen fast jeden Tag da sind.\n\nWas du jetzt tun kannst: Zähl heute, wie viele dieser Zeichen du gerade kennst. Sind es mehrere, nimm diese Woche bewusst eine Sache raus und plane feste Pausen ein. Bleibt es über Wochen so, hol dir Unterstützung.\n\nSchick das der Freundin, die seit Wochen auf Reserve läuft.\n\n#erschöpfung #nervensystem #stress",
+   "thema": "Warnzeichen: Woran du merkst, dass dein Akku leer ist",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 9.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     6.5,
+     "Jeder Zustand braucht etwas anderes. Ausgelaugt hilft zuerst weniger Belastung."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-11-h04",
+   "zeit": "2026-12-11T12:00:00+01:00",
+   "hook": "Du vergisst den dritten Termin diese Woche und *lachst* darüber.",
+   "typ": "szene",
+   "nr": 4,
+   "clip": "clips/hc-2026-11-17-01.mp4",
+   "clip_id": "hc-2026-11-17-01",
+   "pos": "oben",
+   "aha": "Vergesslichkeit kann ein Zeichen für stressbedingte Erschöpfung sein, vor allem wenn sie über Wochen bleibt.",
+   "caption": "Viele Frauen merken erst spät, dass ihr Akku leer ist. Die Warnzeichen sind oft schon lange da.\n\nTypische Warnzeichen für stressbedingte Erschöpfung: Auch Schlaf und freie Tage füllen dich nicht mehr auf, Kleinigkeiten bringen dich aus der Fassung, du vergisst Dinge, und nach Anstrengung brauchst du lange, um dich zu erholen. Nach Sport bist du eher platter als wacher. Genau diese Zeichen beschreibt die Forschung zu stressbedingter Erschöpfung, vor allem wenn sie über Wochen fast jeden Tag da sind.\n\nWas du jetzt tun kannst: Zähl heute, wie viele dieser Zeichen du gerade kennst. Sind es mehrere, nimm diese Woche bewusst eine Sache raus und plane feste Pausen ein. Bleibt es über Wochen so, hol dir Unterstützung.\n\nSchick das der Freundin, die seit Wochen auf Reserve läuft.\n\n#erschöpfung #nervensystem #stress",
+   "thema": "Warnzeichen: Woran du merkst, dass dein Akku leer ist",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-11-h05",
+   "zeit": "2026-12-11T13:30:00+01:00",
+   "hook": "*3 Dinge*, die bei leerem Akku zuerst helfen können",
+   "typ": "erlaubnis",
+   "nr": 5,
+   "clip": "clips/hc-2026-11-17-06.mp4",
+   "clip_id": "hc-2026-11-17-06",
+   "pos": "oben",
+   "aha": "Feste Pausen im Kalender\nLockere Bewegung statt hartem Training\nFrüher ins Bett",
+   "caption": "Viele Frauen merken erst spät, dass ihr Akku leer ist. Die Warnzeichen sind oft schon lange da.\n\nTypische Warnzeichen für stressbedingte Erschöpfung: Auch Schlaf und freie Tage füllen dich nicht mehr auf, Kleinigkeiten bringen dich aus der Fassung, du vergisst Dinge, und nach Anstrengung brauchst du lange, um dich zu erholen. Nach Sport bist du eher platter als wacher. Genau diese Zeichen beschreibt die Forschung zu stressbedingter Erschöpfung, vor allem wenn sie über Wochen fast jeden Tag da sind.\n\nWas du jetzt tun kannst: Zähl heute, wie viele dieser Zeichen du gerade kennst. Sind es mehrere, nimm diese Woche bewusst eine Sache raus und plane feste Pausen ein. Bleibt es über Wochen so, hol dir Unterstützung.\n\nSchick das der Freundin, die seit Wochen auf Reserve läuft.\n\n#erschöpfung #nervensystem #stress",
+   "thema": "Warnzeichen: Woran du merkst, dass dein Akku leer ist",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 9.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     6.5,
+     "Weniger Belastung kann jetzt mehr bringen als jede neue Routine."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-11-h06",
+   "zeit": "2026-12-11T15:00:00+01:00",
+   "hook": "Nach dem Training bist du platter als *vorher*.",
+   "typ": "hoerauf",
+   "nr": 6,
+   "clip": "clips/hc-2026-11-17-06.mp4",
+   "clip_id": "hc-2026-11-17-06",
+   "pos": "oben",
+   "aha": "Mit Reserven macht Sport wacher. Bist du danach platter, kann dein Akku gerade leer sein.",
+   "caption": "Viele Frauen merken erst spät, dass ihr Akku leer ist. Die Warnzeichen sind oft schon lange da.\n\nTypische Warnzeichen für stressbedingte Erschöpfung: Auch Schlaf und freie Tage füllen dich nicht mehr auf, Kleinigkeiten bringen dich aus der Fassung, du vergisst Dinge, und nach Anstrengung brauchst du lange, um dich zu erholen. Nach Sport bist du eher platter als wacher. Genau diese Zeichen beschreibt die Forschung zu stressbedingter Erschöpfung, vor allem wenn sie über Wochen fast jeden Tag da sind.\n\nWas du jetzt tun kannst: Zähl heute, wie viele dieser Zeichen du gerade kennst. Sind es mehrere, nimm diese Woche bewusst eine Sache raus und plane feste Pausen ein. Bleibt es über Wochen so, hol dir Unterstützung.\n\nSchick das der Freundin, die seit Wochen auf Reserve läuft.\n\n#erschöpfung #nervensystem #stress",
+   "thema": "Warnzeichen: Woran du merkst, dass dein Akku leer ist",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-11-h07",
+   "zeit": "2026-12-11T16:30:00+01:00",
+   "hook": "Das zeigt dein Körper, wenn er *leer* ist",
+   "typ": "erkennen",
+   "nr": 7,
+   "clip": "clips/hc-2026-11-18-05.mp4",
+   "clip_id": "hc-2026-11-18-05",
+   "pos": "oben",
+   "aha": "Du bist morgens schon müde\nDu bist schnell gereizt\nDu kannst dich schlechter konzentrieren\nDu erholst dich langsamer",
+   "caption": "Viele Frauen merken erst spät, dass ihr Akku leer ist. Die Warnzeichen sind oft schon lange da.\n\nTypische Warnzeichen für stressbedingte Erschöpfung: Auch Schlaf und freie Tage füllen dich nicht mehr auf, Kleinigkeiten bringen dich aus der Fassung, du vergisst Dinge, und nach Anstrengung brauchst du lange, um dich zu erholen. Nach Sport bist du eher platter als wacher. Genau diese Zeichen beschreibt die Forschung zu stressbedingter Erschöpfung, vor allem wenn sie über Wochen fast jeden Tag da sind.\n\nWas du jetzt tun kannst: Zähl heute, wie viele dieser Zeichen du gerade kennst. Sind es mehrere, nimm diese Woche bewusst eine Sache raus und plane feste Pausen ein. Bleibt es über Wochen so, hol dir Unterstützung.\n\nSchick das der Freundin, die seit Wochen auf Reserve läuft.\n\n#erschöpfung #nervensystem #stress",
+   "thema": "Warnzeichen: Woran du merkst, dass dein Akku leer ist",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 9.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     6.5,
+     "Über Wochen können diese Zeichen auf stressbedingte Erschöpfung hinweisen."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-11-h08",
+   "zeit": "2026-12-11T18:00:00+01:00",
+   "hook": "Unter uns: Was bringt dich gerade alles aus der *Fassung*?",
+   "typ": "unteruns",
+   "nr": 8,
+   "clip": "clips/hc-2026-11-18-05.mp4",
+   "clip_id": "hc-2026-11-18-05",
+   "pos": "oben",
+   "aha": "Reichen schon Kleinigkeiten, kann das ein Warnzeichen sein. Nimm diese Woche eine Sache raus.",
+   "caption": "Viele Frauen merken erst spät, dass ihr Akku leer ist. Die Warnzeichen sind oft schon lange da.\n\nTypische Warnzeichen für stressbedingte Erschöpfung: Auch Schlaf und freie Tage füllen dich nicht mehr auf, Kleinigkeiten bringen dich aus der Fassung, du vergisst Dinge, und nach Anstrengung brauchst du lange, um dich zu erholen. Nach Sport bist du eher platter als wacher. Genau diese Zeichen beschreibt die Forschung zu stressbedingter Erschöpfung, vor allem wenn sie über Wochen fast jeden Tag da sind.\n\nWas du jetzt tun kannst: Zähl heute, wie viele dieser Zeichen du gerade kennst. Sind es mehrere, nimm diese Woche bewusst eine Sache raus und plane feste Pausen ein. Bleibt es über Wochen so, hol dir Unterstützung.\n\nSchick das der Freundin, die seit Wochen auf Reserve läuft.\n\n#erschöpfung #nervensystem #stress",
+   "thema": "Warnzeichen: Woran du merkst, dass dein Akku leer ist",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  },
+  {
+   "id": "2026-12-11-h09",
+   "zeit": "2026-12-11T19:30:00+01:00",
+   "hook": "*4 Fragen*, die dir zeigen, wo du stehst",
+   "typ": "koerper",
+   "nr": 9,
+   "clip": "clips/hc-2026-12-07-03.mp4",
+   "clip_id": "hc-2026-12-07-03",
+   "pos": "oben",
+   "aha": "Gleicht eine gute Nacht deinen Tag aus?\nBist du nach Sport wacher oder platter?\nBringen dich Kleinigkeiten aus der Fassung?\nReicht ein freies Wochenende noch?",
+   "caption": "Viele Frauen merken erst spät, dass ihr Akku leer ist. Die Warnzeichen sind oft schon lange da.\n\nTypische Warnzeichen für stressbedingte Erschöpfung: Auch Schlaf und freie Tage füllen dich nicht mehr auf, Kleinigkeiten bringen dich aus der Fassung, du vergisst Dinge, und nach Anstrengung brauchst du lange, um dich zu erholen. Nach Sport bist du eher platter als wacher. Genau diese Zeichen beschreibt die Forschung zu stressbedingter Erschöpfung, vor allem wenn sie über Wochen fast jeden Tag da sind.\n\nWas du jetzt tun kannst: Zähl heute, wie viele dieser Zeichen du gerade kennst. Sind es mehrere, nimm diese Woche bewusst eine Sache raus und plane feste Pausen ein. Bleibt es über Wochen so, hol dir Unterstützung.\n\nSchick das der Freundin, die seit Wochen auf Reserve läuft.\n\n#erschöpfung #nervensystem #stress",
+   "thema": "Warnzeichen: Woran du merkst, dass dein Akku leer ist",
+   "woche": "2026-KW50",
+   "variante": "A",
+   "dauer": 9.0,
+   "aha_ab": 0.0,
+   "folge": [
+    [
+     6.5,
+     "Zwei Antworten auf der müden Seite? Dann nimm diese Woche Belastung raus."
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-11-h10",
+   "zeit": "2026-12-11T21:00:00+01:00",
+   "hook": "Ich wünschte, du würdest die Warnzeichen vor Weihnachten *ernst* nehmen.",
+   "typ": "wuenschte",
+   "nr": 10,
+   "clip": "clips/hc-2026-11-17-01.mp4",
+   "clip_id": "hc-2026-11-17-01",
+   "pos": "oben",
+   "aha": "Schlaf hilft nicht mehr, Kleinigkeiten nerven, du vergisst Dinge. Kennst du mehrere davon seit Wochen, nimm etwas raus.",
+   "caption": "Viele Frauen merken erst spät, dass ihr Akku leer ist. Die Warnzeichen sind oft schon lange da.\n\nTypische Warnzeichen für stressbedingte Erschöpfung: Auch Schlaf und freie Tage füllen dich nicht mehr auf, Kleinigkeiten bringen dich aus der Fassung, du vergisst Dinge, und nach Anstrengung brauchst du lange, um dich zu erholen. Nach Sport bist du eher platter als wacher. Genau diese Zeichen beschreibt die Forschung zu stressbedingter Erschöpfung, vor allem wenn sie über Wochen fast jeden Tag da sind.\n\nWas du jetzt tun kannst: Zähl heute, wie viele dieser Zeichen du gerade kennst. Sind es mehrere, nimm diese Woche bewusst eine Sache raus und plane feste Pausen ein. Bleibt es über Wochen so, hol dir Unterstützung.\n\nSchick das der Freundin, die seit Wochen auf Reserve läuft.\n\n#erschöpfung #nervensystem #stress",
+   "thema": "Warnzeichen: Woran du merkst, dass dein Akku leer ist",
+   "woche": "2026-KW50",
+   "variante": "B",
+   "dauer": 6.0,
+   "aha_ab": 0.0,
+   "folge": []
+  }
+ ]
+}
