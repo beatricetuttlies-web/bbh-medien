@@ -42,13 +42,21 @@ def git(*a, ok=False):
     return r
 
 
+def format_args(slot):
+    """Formattest seit 2.12.2026: Länge, zweiter Text später, Folge-Platten, Off-Stimme (Datei liegt auf dem Branch)."""
+    d = {"dauer": float(slot.get("dauer", 6)), "aha_ab": float(slot.get("aha_ab", 0)), "folge": slot.get("folge", [])}
+    if slot.get("stimme"):
+        d.update(stimme=HT / slot["stimme"], stimme_start=float(slot.get("stimme_start", 0)), stimme_dauer=slot.get("stimme_dauer"))
+    return d
+
+
 def bereitstellen(slot):
     """Rendert das Reel nach ht/jetzt/<id>.mp4, legt es auf den Branch (ein Commit, force-with-lease) und wartet,
     bis die raw-URL antwortet."""
     import hookbild                     # erst hier: braucht Pillow, das der Workflow nur bei Bedarf installiert
     ziel = HT / "jetzt" / f"{slot['id']}.mp4"
     ziel.parent.mkdir(exist_ok=True)
-    hookbild.rendern(HT / slot["clip"], slot["hook"], ziel, slot.get("pos", "oben"), FONTS, aha=slot.get("aha", ""))
+    hookbild.rendern(HT / slot["clip"], slot["hook"], ziel, slot.get("pos", "oben"), FONTS, aha=slot.get("aha", ""), **format_args(slot))
     gestern = (jetzt() - datetime.timedelta(days=1)).date().isoformat()
     for alt in (HT / "jetzt").glob("*.mp4"):
         if alt.name[:10] < gestern:
@@ -62,7 +70,7 @@ def bereitstellen(slot):
         git("fetch", "-q", "origin", "hooktests")
         git("reset", "-q", "--hard", "origin/hooktests")
         ziel.parent.mkdir(exist_ok=True)
-        hookbild.rendern(HT / slot["clip"], slot["hook"], ziel, slot.get("pos", "oben"), FONTS, aha=slot.get("aha", ""))
+        hookbild.rendern(HT / slot["clip"], slot["hook"], ziel, slot.get("pos", "oben"), FONTS, aha=slot.get("aha", ""), **format_args(slot))
     else:
         raise MetaFehler("Push auf hooktests klappt nicht")
     url = BASIS + f"jetzt/{slot['id']}.mp4"
@@ -78,7 +86,7 @@ def bereitstellen(slot):
 
 
 def posten(slot, plan):
-    erg = {k: slot[k] for k in ("id", "zeit", "hook", "typ", "nr", "clip_id", "thema", "woche") if k in slot}
+    erg = {k: slot[k] for k in ("id", "zeit", "hook", "typ", "nr", "clip_id", "thema", "woche", "variante", "dauer") if k in slot}
     erg["versuch"] = jetzt().isoformat(timespec="seconds")
     try:
         url = bereitstellen(slot)
@@ -102,7 +110,7 @@ def zahlen_holen():
         if jetzt() - gepostet < datetime.timedelta(hours=48):
             continue
         werte = {}
-        for metriken in (METRIKEN, ["views", "reach", "ig_reels_avg_watch_time"]):
+        for metriken in (METRIKEN + ["follows", "profile_visits"], METRIKEN, ["views", "reach", "ig_reels_avg_watch_time"]):
             try:
                 r = api("GET", f"{d['media_id']}/insights", metric=",".join(metriken))
                 werte = {m["name"]: (m.get("values") or [{}])[0].get("value", m.get("total_value", {}).get("value"))

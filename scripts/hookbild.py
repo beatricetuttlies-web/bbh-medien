@@ -124,24 +124,72 @@ def ebene(text, pos="oben", fonts=None, aha=""):
     return Image.alpha_composite(hook, ahabild) if ahabild else hook
 
 
-def rendern(clip, text, aus, pos="oben", fonts=None, aha=""):
+def einzelplatte(text, fonts=None):
+    """Eine einzelne Platte (Montserrat, wie der zweite Text), mittig, für Folge-Platten im Formattest."""
+    f = fonts_ordner(fonts)
+    a_n = ImageFont.truetype(str(f / "montserrat-latin-400-normal.ttf"), AHA_GROESSE)
+    zeilen, leer = umbrechen(text.replace("*", ""), a_n, a_n, AHA_BREITE)
+    zh = int(AHA_GROESSE * AHA_ZEILE)
+    pb = int(max(b for _, b in zeilen)) + 2 * PAD_X
+    ph = zh * len(zeilen) + 2 * AHA_PAD_Y
+    y0 = (H - ph) // 2 - 40
+    bild = platte(Image.new("RGBA", (B, H), (0, 0, 0, 0)), (B - pb) // 2, y0, pb, ph)
+    text_setzen(bild, zeilen, leer, y0 + AHA_PAD_Y, zh, a_n, a_n, TINTE, TINTE, 0.12)
+    return bild
+
+
+def rendern(clip, text, aus, pos="oben", fonts=None, aha="", musik=None, musik_start=0.0,
+            dauer=DAUER, aha_ab=AHA_AB, folge=None, stimme=None, stimme_start=0.0, stimme_dauer=None):
+    """Seit 2.12.2026 (Formattest, Beas Entscheidung):
+    dauer      6 oder 12 Sekunden. Längere Reels spielen den 6-Sekunden-Clip in halber Geschwindigkeit (ruhig, keine Schleife).
+    aha_ab     ab welcher Sekunde der zweite Text erscheint (0 = sofort; 2 = erst Hook allein, dann zweiter Text dazu).
+    folge      [[ab, text], ...]: ab Sekunde `ab` ersetzt eine einzelne Platte Hook und zweiten Text (z. B. der Schritt).
+    stimme     Off-Stimme (Beas Sprachmemo), Ausschnitt ab stimme_start, Länge stimme_dauer; ersetzt Musik und Stille.
+    """
+    dauer = float(dauer or DAUER)
+    folge = [(float(ab), txt) for ab, txt in (folge or []) if txt]
     with tempfile.TemporaryDirectory() as tmp:
+        tmp = pathlib.Path(tmp)
         hook, ahabild = ebenen(text, aha, pos, fonts)
-        p1, p2 = pathlib.Path(tmp) / "hook.png", pathlib.Path(tmp) / "aha.png"
-        hook.save(p1)
-        eingaben = ["-loop", "1", "-framerate", "30", "-i", str(p1)]
-        filt = "[1]format=rgba[o1];[0:v][o1]overlay=0:0:shortest=1[v1]"
+        ende_hook = folge[0][0] if folge else dauer
+        ebenen_liste = [(hook, 0.0, ende_hook)]
         if ahabild:
-            ahabild.save(p2)
-            eingaben += ["-loop", "1", "-framerate", "30", "-i", str(p2)]
-            filt += ";[2]format=rgba[o2];[v1][o2]overlay=0:0:shortest=1[v2]"
-        filt += f";[{'v2' if ahabild else 'v1'}]format=yuv420p[v]"
-        # Ton raus (seit 18.11.2026, Beas Wunsch): stille Tonspur statt Originalton, damit Instagram eine Tonspur hat
-        stumm = len(eingaben) // 6 + 1
-        eingaben += ["-f", "lavfi", "-t", str(DAUER), "-i", "anullsrc=r=48000:cl=stereo"]
-        cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(clip), *eingaben, "-filter_complex", filt, "-map", "[v]",
-               "-map", f"{stumm}:a", "-c:a", "aac", "-b:a", "128k"] + \
-              ["-t", str(DAUER), "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-r", "30",
+            ebenen_liste.append((ahabild, float(aha_ab or 0), ende_hook))
+        for i, (ab, txt) in enumerate(folge):
+            bis = folge[i + 1][0] if i + 1 < len(folge) else dauer
+            ebenen_liste.append((einzelplatte(txt, fonts), ab, bis))
+        eingaben, filt, vorher = [], [], "0:v"
+        if dauer > DAUER + 0.01:
+            filt.append(f"[0:v]setpts=PTS*{dauer / DAUER:.4f},fps=30[v0]")
+            vorher = "v0"
+        for n, (bild, ab, bis) in enumerate(ebenen_liste, start=1):
+            pfad = tmp / f"e{n}.png"
+            bild.save(pfad)
+            eingaben += ["-loop", "1", "-framerate", "30", "-i", str(pfad)]
+            zeit = "" if (ab <= 0 and bis >= dauer) else f":enable='between(t,{ab:.2f},{bis:.2f})'"
+            filt.append(f"[{n}]format=rgba[o{n}];[{vorher}][o{n}]overlay=0:0:shortest=1{zeit}[v{n}]")
+            vorher = f"v{n}"
+        filt.append(f"[{vorher}]format=yuv420p[v]")
+        ton_index = len(ebenen_liste) + 1
+        if stimme:
+            sd = float(stimme_dauer) if stimme_dauer else dauer
+            eingaben += ["-ss", f"{float(stimme_start):.2f}", "-t", f"{min(sd, dauer):.2f}", "-i", str(stimme)]
+            filt.append(f"[{ton_index}:a]aformat=channel_layouts=stereo,aresample=48000,highpass=f=80,"
+                        f"loudnorm=I=-16:TP=-1.5,adelay=250|250,apad,atrim=0:{dauer:.2f},afade=t=out:st={dauer - 0.4:.2f}:d=0.4[a]")
+            ton = "[a]"
+        elif musik:
+            # Musik (30.11.2026), seit 2.12.2026 ausgesetzt, solange automatisch gepostet wird (Bea). Nur mit Titeln in LIZENZEN.md.
+            eingaben += ["-ss", f"{musik_start:.2f}", "-t", str(dauer), "-i", str(musik)]
+            filt.append(f"[{ton_index}:a]aformat=channel_layouts=stereo,aresample=48000,loudnorm=I=-18:TP=-1.5,"
+                        f"afade=t=in:d=0.3,afade=t=out:st={dauer - 0.6}:d=0.6[a]")
+            ton = "[a]"
+        else:
+            # stille Tonspur, damit Instagram eine Tonspur hat
+            eingaben += ["-f", "lavfi", "-t", str(dauer), "-i", "anullsrc=r=48000:cl=stereo"]
+            ton = f"{ton_index}:a"
+        cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(clip), *eingaben, "-filter_complex", ";".join(filt),
+               "-map", "[v]", "-map", ton, "-c:a", "aac", "-b:a", "128k",
+               "-t", f"{dauer:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-r", "30",
                "-movflags", "+faststart", str(aus)]
         subprocess.run(cmd, check=True)
     return aus
