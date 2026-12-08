@@ -76,10 +76,10 @@ def platte(bild, x0, y0, pb, ph):
     return bild
 
 
-def text_setzen(bild, zeilen, leer, y, zh, normal, kursiv, farbe_n, farbe_k, versatz):
+def text_setzen(bild, zeilen, leer, y, zh, normal, kursiv, farbe_n, farbe_k, versatz, links=None):
     d = ImageDraw.Draw(bild)
     for zeile, b in zeilen:
-        x = (B - b) / 2
+        x = links if links is not None else (B - b) / 2
         for n, (w, k, wb, kleben) in enumerate(zeile):
             if n and not kleben:
                 x += leer
@@ -98,10 +98,18 @@ def ebenen(text, aha="", pos="oben", fonts=None):
     pb = int(max(b for _, b in zeilen)) + 2 * PAD_X
     ph = zh * len(zeilen) + 2 * PAD_Y
     a_zeilen, a_ph, a_pb = [], 0, 0
+    liste = "\n" in aha     # seit 8.12.2026 (Formattest Liste, Bea): zweiter Text als Liste, eine Zeile pro Punkt, linksbündig
     if aha:
         mfont = f / "montserrat-latin-400-normal.ttf"
         a_n = ImageFont.truetype(str(mfont), AHA_GROESSE)
-        a_zeilen, a_leer = umbrechen(aha.replace("*", ""), a_n, a_n, AHA_BREITE)
+        if liste:
+            a_zeilen = []
+            for absatz in aha.replace("*", "").split("\n"):
+                if absatz.strip():
+                    z, a_leer = umbrechen(absatz, a_n, a_n, AHA_BREITE)
+                    a_zeilen += z
+        else:
+            a_zeilen, a_leer = umbrechen(aha.replace("*", ""), a_n, a_n, AHA_BREITE)
         a_zh = int(AHA_GROESSE * AHA_ZEILE)
         a_pb = int(max(b for _, b in a_zeilen)) + 2 * PAD_X
         a_ph = a_zh * len(a_zeilen) + 2 * AHA_PAD_Y
@@ -114,7 +122,8 @@ def ebenen(text, aha="", pos="oben", fonts=None):
         return hook, None
     ay = y0 + ph + ABSTAND
     ahabild = platte(Image.new("RGBA", (B, H), (0, 0, 0, 0)), (B - a_pb) // 2, ay, a_pb, a_ph)
-    text_setzen(ahabild, a_zeilen, a_leer, ay + AHA_PAD_Y, a_zh, a_n, a_n, TINTE, TINTE, 0.12)
+    text_setzen(ahabild, a_zeilen, a_leer, ay + AHA_PAD_Y, a_zh, a_n, a_n, TINTE, TINTE, 0.12,
+                links=(B - a_pb) // 2 + PAD_X if liste else None)
     return hook, ahabild
 
 
@@ -141,7 +150,7 @@ def einzelplatte(text, fonts=None):
 def rendern(clip, text, aus, pos="oben", fonts=None, aha="", musik=None, musik_start=0.0,
             dauer=DAUER, aha_ab=AHA_AB, folge=None, stimme=None, stimme_start=0.0, stimme_dauer=None):
     """Seit 2.12.2026 (Formattest, Beas Entscheidung):
-    dauer      6 oder 12 Sekunden. Längere Reels spielen den 6-Sekunden-Clip in halber Geschwindigkeit (ruhig, keine Schleife).
+    dauer      6, 9 (Liste) oder 12 Sekunden. Längere Reels spielen den 6-Sekunden-Clip in halber Geschwindigkeit (ruhig, keine Schleife).
     aha_ab     ab welcher Sekunde der zweite Text erscheint (0 = sofort; 2 = erst Hook allein, dann zweiter Text dazu).
     folge      [[ab, text], ...]: ab Sekunde `ab` ersetzt eine einzelne Platte Hook und zweiten Text (z. B. der Schritt).
     stimme     Off-Stimme (Beas Sprachmemo), Ausschnitt ab stimme_start, Länge stimme_dauer; ersetzt Musik und Stille.
